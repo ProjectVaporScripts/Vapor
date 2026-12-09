@@ -160,29 +160,7 @@ contentContainer:GetPropertyChangedSignal("AbsoluteSize"):Connect(updateScrollSi
 
 local function setTab(tabName)
     if tabName == "Changelog" then
-        content.Text = [[#VaporMvsd V1.6
-
-Ability Tab: Updated
-
-Added New ability cooldown [Teleporter]
-
-New Tab: Performance
-
-Performance Mode - will strip textures, shadows, particles, effects and etc
-
-FpsCounter - will display your current fps on screen
-
-RemoveTextures - will disable decals and etc
-
-RemoveParticlesEffects - will remove trains, beams, smoke, fire and etc
-
-RemoveAnimations - will freeze every animation, like everyone around you will slide (You included)
-
-RemoveShadows - u can remove bloom, blur, sun rays and etc
-
-FlatTerrainWater - will kill the grass blades and the animated water waves
-
-LowestGraphics - will set roblox own graphics to 1]]
+        content.Text = [[We back after 2 months, a new update is on the way, Fixing all features , rewriting them to stay up to code with mvsd new anti-system]]
     end
     task.wait()
     updateScrollSize()
