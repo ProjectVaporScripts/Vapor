@@ -160,23 +160,13 @@ contentContainer:GetPropertyChangedSignal("AbsoluteSize"):Connect(updateScrollSi
 
 local function setTab(tabName)
     if tabName == "Changelog" then
-        content.Text = [[VaporMvsdFarm V1.4
+        content.Text = [[VaporMvsdFarm V1.5
 
-Autofarm Tab: Updated
-
-RandomFarm - was fixed, you can now be able to automatically be placed on any open spot on the pads
-GunKillAll - was improved
-FarmingPads - was updated and improved
-
-
-AutoBuy/Auto Open case tabs: Updated
-
-Added all the new cases to buy and open
-
-
-Teleport Tab: Updated
-
-All features were updated, you can now teleport]]
+- Updated pads for farming
+- Autobuy/AutoOpen Case tabs was fixed
+- TeleportTab fixed
+- Added all new cases
+- Auto Teleport improve, with mins of ur choice to auto teleport to pad]]
     end
     task.wait()
     updateScrollSize()
