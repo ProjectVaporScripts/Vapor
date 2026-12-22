@@ -160,7 +160,69 @@ contentContainer:GetPropertyChangedSignal("AbsoluteSize"):Connect(updateScrollSi
 
 local function setTab(tabName)
     if tabName == "Changelog" then
-        content.Text = [[We back after 2 months, a new update is on the way, Fixing all features , rewriting them to stay up to code with mvsd new anti-system]]
+        content.Text = [[Crash features [Knife/Shroud] , Blind All , MassBlind , Shroud Cooldown is removed since mvsd updated AntiCheat, Gun kill all is now delayed no longer fast... But I did Recoded all features & updated to mvsd new code, made it easier for you to find features now as features are placed based on the tabs.
+
+VaporMvsd V1.7
+
+Misc Tab: 
+
+- Anti Void , if you fall thru map u will be placed in sky to save u from dying, then teleported back to ur last location in the map
+
+
+Player Tab: Esp & Player Movement
+
+- Improved the esp features
+- You can now pick your own color for esp
+- Added distance meter
+
+
+Combat Tab: Hitbox features
+
+- You can now change your own color for the hbe
+
+
+Rage Tab: 
+
+- Improved [Stick To Target features]
+- Fixed Stick Kill Aura
+
+
+
+Gun Tab: (All gun features are listed there)
+
+- Fixed Gun Cooldown
+- Improved Crosshair tab
+- Fixed Autoshoot
+- Gun Kill all fixed
+- Wallbang features was fixed
+- SilentAim features was fixed
+
+Weapon Spoofer: (All Legendary Guns/Knifes/Snipers) Still in beta
+
+- Added all Catergorys of Guns/Knifes/Snipers. , If its marked as "X" then the items is not in your current server yet
+
+
+Knife Tab: (All knife features are listed there)
+
+- Fixed AutoStab
+- Fixed AutoKnifeSpam
+- Knife Kill all Fixed
+
+
+Teleport Tab:
+
+- Fixed all servers, you can now teleport
+
+
+Keyblind Tab:
+
+- All features are in this tab for (PC users only) you can use your keys to toggle features instead of going inside the tab.
+
+
+Setting Tab:
+
+- Fixed the theme's
+- UI Opacity , will allow you to hide the game behind the UI.]]
     end
     task.wait()
     updateScrollSize()
